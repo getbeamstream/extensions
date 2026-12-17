@@ -1,6 +1,15 @@
 {
   "extensions": [
     {
+      "id": "github",
+      "name": "GitHub",
+      "description": "Your pull requests, review requests and issues, and repository search",
+      "icon": "🐙",
+      "author": "getbeamstream",
+      "repo": "getbeamstream/beamstream-github",
+      "ref": "28b973b3e1cc1f065b32da6ea85d9863705196f0"
+    },
+    {
       "id": "hello-world",
       "name": "Hello World",
       "description": "The smallest extension: says hello to what you type",
@@ -8,6 +17,15 @@
       "author": "getbeamstream",
       "repo": "getbeamstream/beamstream",
       "path": "extensions/hello-world"
+    },
+    {
+      "id": "brew",
+      "name": "Homebrew",
+      "description": "Search, install and upgrade Homebrew formulae and casks",
+      "icon": "🍺",
+      "author": "getbeamstream",
+      "repo": "getbeamstream/beamstream-brew",
+      "ref": "e83b47a4882f647af643fefe88af5be38901f0d1"
     },
     {
       "id": "spotify",
