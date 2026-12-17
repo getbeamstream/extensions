@@ -1,0 +1,40 @@
+{
+  "extensions": [
+    {
+      "id": "hello-world",
+      "name": "Hello World",
+      "description": "The smallest extension: says hello to what you type",
+      "icon": "👋",
+      "author": "getbeamstream",
+      "repo": "getbeamstream/beamstream",
+      "path": "extensions/hello-world"
+    },
+    {
+      "id": "spotify",
+      "name": "Spotify",
+      "description": "Play, pause, skip and set the volume of the Spotify app",
+      "icon": "🎵",
+      "author": "getbeamstream",
+      "repo": "getbeamstream/beamstream-spotify",
+      "ref": "1786b1902497b0fd1437319929b1a53fe44766c1"
+    },
+    {
+      "id": "uuid",
+      "name": "UUID Generator",
+      "description": "New random UUIDs, pasted or copied",
+      "icon": "🎲",
+      "author": "getbeamstream",
+      "repo": "getbeamstream/beamstream",
+      "path": "extensions/uuid"
+    },
+    {
+      "id": "world-clock",
+      "name": "World Clock",
+      "description": "The time in cities around the world",
+      "icon": "🕐",
+      "author": "getbeamstream",
+      "repo": "getbeamstream/beamstream",
+      "path": "extensions/world-clock"
+    }
+  ]
+}
