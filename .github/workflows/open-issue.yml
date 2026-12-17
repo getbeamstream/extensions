@@ -1,0 +1,29 @@
+# Opens an issue as github-actions[bot], so the project's own issues appear under the project
+# rather than a personal account: gh workflow run open-issue.yml -f title=… -f body=… -f labels=…
+name: Open issue
+
+on:
+  workflow_dispatch:
+    inputs:
+      title:
+        required: true
+      body:
+        required: true
+      labels:
+        description: Comma-separated labels
+        required: false
+
+permissions:
+  issues: write
+
+jobs:
+  open:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      TITLE: ${{ inputs.title }}
+      BODY: ${{ inputs.body }}
+      LABELS: ${{ inputs.labels }}
+    steps:
+      - run: gh issue create --title "$TITLE" --body "$BODY" ${LABELS:+--label "$LABELS"}

@@ -1,0 +1,18 @@
+# Checks the catalog on every pull request: the rules in README.md, then that each extension
+# downloads from GitHub and has a usable extension.json, as Beamstream will install it.
+name: Check
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  catalog:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - run: python3 scripts/check.py
