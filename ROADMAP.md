@@ -37,5 +37,6 @@ Homebrew, and no API key. Want to write one? Say so in an issue, then follow
 ## Done
 
 - [Spotify](https://github.com/getbeamstream/beamstream-spotify)
+- [Docker](https://github.com/getbeamstream/beamstream-docker)
 - [GitHub](https://github.com/getbeamstream/beamstream-github)
 - [Homebrew](https://github.com/getbeamstream/beamstream-brew)
