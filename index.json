@@ -37,6 +37,15 @@
       "ref": "e83b47a4882f647af643fefe88af5be38901f0d1"
     },
     {
+      "id": "pomodoro",
+      "name": "Pomodoro",
+      "description": "Work in 25- or 50-minute sessions with breaks, and get a notification when each one ends",
+      "icon": "🍅",
+      "author": "getbeamstream",
+      "repo": "getbeamstream/beamstream-pomodoro",
+      "ref": "08577c4d9c6de81a0a118ef6237d90d8439b029d"
+    },
+    {
       "id": "spotify",
       "name": "Spotify",
       "description": "Play, pause, skip and set the volume of the Spotify app",

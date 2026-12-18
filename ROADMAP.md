@@ -20,8 +20,8 @@ Homebrew, and no API key. Want to write one? Say so in an issue, then follow
 ## For the Mac
 
 - **Apple Music**: play, pause, skip and set the volume, like the Spotify extension.
-- **Timer and Pomodoro**: `timer 25` ends with a notification; a background process does the
-  waiting.
+- **Timer**: `timer 10` ends with a notification; a background process does the waiting, as in
+  the Pomodoro extension.
 - **Reminders and Notes**: `remind buy bread` adds a reminder, `note …` a note, through the apps'
   scripting.
 - **Keep Awake**: stop the Mac from sleeping for a while (`caffeinate`).
@@ -40,3 +40,4 @@ Homebrew, and no API key. Want to write one? Say so in an issue, then follow
 - [Docker](https://github.com/getbeamstream/beamstream-docker)
 - [GitHub](https://github.com/getbeamstream/beamstream-github)
 - [Homebrew](https://github.com/getbeamstream/beamstream-brew)
+- [Pomodoro](https://github.com/getbeamstream/beamstream-pomodoro)
