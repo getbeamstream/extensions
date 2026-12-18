@@ -24,7 +24,6 @@ Homebrew, and no API key. Want to write one? Say so in an issue, then follow
   the Pomodoro extension.
 - **Reminders and Notes**: `remind buy bread` adds a reminder, `note …` a note, through the apps'
   scripting.
-- **Keep Awake**: stop the Mac from sleeping for a while (`caffeinate`).
 - **Wi-Fi and Bluetooth**: turn them on and off, connect your headphones (`blueutil` from Homebrew).
 - **Focus and Do Not Disturb**: switch them in one key.
 - **Dictionary**: definitions from the dictionary built into macOS, offline.
