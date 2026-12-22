@@ -8,7 +8,8 @@ Beamstream reads [`index.json`](index.json) from this repository when the store 
 an extension by downloading its repository's archive from GitHub into
 `~/Library/Application Support/Beamstream/extensions/<id>`. Nothing else is sent anywhere.
 
-Ideas for new extensions are in [ROADMAP.md](ROADMAP.md).
+Ideas for new extensions are in [ROADMAP.md](ROADMAP.md). Questions about writing one: ask on
+[Discord](https://discord.gg/uj86tUC6Dz).
 
 ## Add your extension
 
