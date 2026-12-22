@@ -10,6 +10,15 @@
       "ref": "3a3162b72d710d18c6fac960eb48352b82c7268d"
     },
     {
+      "id": "encode",
+      "name": "Encode and Decode",
+      "description": "Base64, URL and HTML encoding, JWT decoding, and SHA-256, SHA-1 and MD5 hashes of what you type",
+      "icon": "🔐",
+      "author": "getbeamstream",
+      "repo": "getbeamstream/beamstream-encode",
+      "ref": "3c937d558d57e44b3c0e236abd6859b24d6e4dad"
+    },
+    {
       "id": "github",
       "name": "GitHub",
       "description": "Your pull requests, review requests and issues, and repository search",

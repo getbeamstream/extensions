@@ -10,8 +10,6 @@ Homebrew, and no API key. Want to write one? Say so in an issue, then follow
 - **Recent Projects**: the git repositories in your code folders, most recently changed first;
   ↩ opens one in your editor (VS Code, Cursor, Zed…), ⌘↩ in the terminal.
 - **Kill Port**: `port 3000` shows what listens on that port (`lsof -i`); ↩ stops it.
-- **Encode and Decode**: Base64, URL encoding, a decoded JWT, SHA and MD5 hashes of what you type;
-  ↩ copies.
 - **Timestamps**: `ts 1734441600` as a readable date in your time zone and in UTC; `ts now` as a
   Unix timestamp.
 - **Colors**: `#ff5f57` as RGB, HSL, SwiftUI and CSS, with the closest emoji square as its icon.
@@ -40,3 +38,4 @@ Homebrew, and no API key. Want to write one? Say so in an issue, then follow
 - [GitHub](https://github.com/getbeamstream/beamstream-github)
 - [Homebrew](https://github.com/getbeamstream/beamstream-brew)
 - [Pomodoro](https://github.com/getbeamstream/beamstream-pomodoro)
+- [Encode and Decode](https://github.com/getbeamstream/beamstream-encode)
